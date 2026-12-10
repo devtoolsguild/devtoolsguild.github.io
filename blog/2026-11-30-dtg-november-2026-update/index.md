@@ -64,31 +64,26 @@ _**TL;DR**: Glamsterdam upgrade on Hoodi testnet December 15, no changes to gas 
 * Headliners:
   * Consensus layer: [EIP-7732 ePBS](https://forkcast.org/eips/7732).
   * Execution layer: [EIP-7928 Block-level Access Lists](https://forkcast.org/eips/7928).
-* [Glamsterdam activates on Hoodi testnet](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule) December 15 (19:12:24 UTC), with a 200M gas limit.  Mainnet date to be decided, [mid January at the earliest](https://forkcast.org/calls/acde/249/).
+* [Glamsterdam activates on Hoodi testnet](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule) December 15 (19:12:24 UTC), with a 200M gas limit.
+* Mainnet target [January 26, 2027](https://forkcast.org/calls/acdc/193/), if the Hoodi upgrade goes smoothly.
 * Gas repricing ([EIP-8037](https://forkcast.org/eips/8037) & [EIP-8038](https://forkcast.org/eips/8038)) [ships without protocol changes](https://forkcast.org/calls/acdc/192/).  Spec variants were explored, none fixed all broken invariants without introducing new ones.
-  * [EIP-8037/8038 update](https://blog.ethereum.org/2026/11/06/glamsterdam-8037-8038): check whether contracts or offchain code rely on any of the [eight invariants](https://github.com/ethereum/glamsterdam-gas-invariants) broken by the repricing, such as hardcoded gas budgets.  Contact glamsterdam@ethereum.org if affected.
+  * [EIP-8037/8038 update](https://blog.ethereum.org/2026/11/06/glamsterdam-8037-8038): check whether contracts or offchain code rely on any of the [eight invariants](https://github.com/ethereum/glamsterdam-gas-invariants) broken by the repricing, such as hardcoded gas budgets.
   * ChainSecurity, Dedaub & EF [presented findings](https://forkcast.org/calls/acdt/103/): ~10-15K mainnet contracts affected, mostly hardcoded gas budgets that are insufficient after the upgrade.
   * 50+ affected teams contacted, fixes for high and most medium severity findings [on track for mid January](https://forkcast.org/calls/acdt/104/).
   * Rahul Kothari (EF): [Glamsterdam for app developers](https://www.youtube.com/watch?v=S6dYL7KMvz8) Devcon 8 presentation.
-* Test contracts and gas estimation on Sepolia & Hoodi, especially fixed gas stipends, hardcoded gas limits or assumptions about remaining gas.
 
 ### [Hegotá upgrade](https://forkcast.org/upgrade/hegota) (target 2027)
 
 * Headliners:
-  * Consensus layer: [EIP-7805 FOCIL](https://forkcast.org/eips/7805) (Fork-choice enforced Inclusion Lists).
   * Execution layer: [EIP-8141 Frame transaction](https://forkcast.org/eips/8141).
-* FOCIL headliner status [under review](https://forkcast.org/calls/acdc/192/) as post-quantum work is prioritised, decision expected in December.
-* [EIP-8198](https://forkcast.org/eips/8198) quick slots [declined for inclusion](https://forkcast.org/calls/acdc/191/), withdrawn by Ethlabs to prioritise post-quantum.  [EIP-8483](https://forkcast.org/eips/8483) post-quantum material registration for validators & builders proposed for inclusion.
-* [bogota-devnet-3](https://forkcast.org/networks/bogota-devnet-3/) scope: `PROOF` frames (forward compatibility with post-quantum signature aggregation) and updated [EIP-8298](https://forkcast.org/eips/8298) SETCODEFROM.
-* Signalling polls for the names of the upgrades after Hegotá: [I-star](https://ethereum-magicians.org/t/i-star-name-for-consensus-layer-upgrade-after-heze/26717) (consensus layer) & [Devcon city](https://ethereum-magicians.org/t/devcon-city-name-for-execution-layer-upgrade-after-bogota/30195) (execution layer).
 
 ### Ethereum Foundation
 
 * [Devcon 8 recap](https://blog.ethereum.org/2026/11/25/devcon-mumbai-wrap) (Mumbai, India): 6,821 attendees, 71% attending their first Devcon.  Talks available on the [Devcon archive](https://archive.devcon.org/watch/?event=devcon8&sort=eventId&order=desc).
 * [Devtooling builders session](https://www.youtube.com/watch?v=O_ubnUKwXxU) at Devcon 8: panel hosted by EF Builder Enablement and facilitated by Austin Griffith, devtool builders share how they fund their projects, use AI in their work and adapt their tools for people building with agents.
-* Justin Drake & Kev: [post-quantum transition](https://www.youtube.com/watch?v=rqJ5ir-8hAQ) Devcon 8 presentation, target for completing the post-quantum and post-AI transition brought forward a year to late 2028.  Updated [strawmap](https://strawmap.org).
+* Justin Drake & Kev: [post-quantum transition](https://www.youtube.com/watch?v=rqJ5ir-8hAQ) Devcon 8 presentation, target for completing the post-quantum and post-AI transition brought forward.  Updated [strawmap](https://strawmap.org).
 * Post-quantum, post-AI (PQAI) series: [preparing Ethereum for a post-quantum, post-AI world](https://blog.ethereum.org/2026/11/23/pqai-0) & [Keccak-256 as the single hash function](https://blog.ethereum.org/2026/11/24/pqai-1) for post-quantum cryptography.
-* Devcon 9: Lisbon, Portugal, October 12-14, 2027.
+* [Devcon 9](https://devcon.org): Lisbon, Portugal, October 12-14, 2027.
 
 ---
 
